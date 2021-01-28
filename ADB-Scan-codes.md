@@ -1,6 +1,6 @@
 
 * IIgs
-* scan codes > 0x51 set the keypad bit but are not remapped in any way
+* scan codes > $57 set the keypad bit but are not otherwise remapped.
 * scan codes between $40 and $50 (keypad keys) set the keypad bit. 
 
 
